@@ -1,2 +1,2 @@
-# pirmais-prjekts
+# pirmais-projekts
 pirmais projekts
