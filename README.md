@@ -33,27 +33,6 @@ What someone needs installed before running your project:
 
 Example
 node --version   # Node.js 18 or higher
-### Installation
-
-1. Clone the repository
-   
-bash
-   git clone https://github.com/your-username/your-repo.git
-   
-2. Go into the project folder
-   
-bash
-   cd your-repo
-   
-3. Install dependencies
-   
-bash
-   npm install
-   
-4. Start the project
-   
-bash
-   npm start
    
 ## Usage
 
